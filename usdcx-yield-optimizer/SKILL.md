@@ -11,6 +11,8 @@ metadata:
   tags: "defi, mainnet-only"
 ---
 
+> **Archived: not maintained, with known issues. Do not use with real funds.** The skills SmartX maintains are in [smartx-agentic-suite](https://github.com/SmartX-Finance/smartx-agentic-suite); this skill's issues are listed in the [archive README](../README.md#known-issues).
+
 # USDCx Yield Optimizer
 
 **The first autonomous yield deployer for Bitflow's native stablecoin.**

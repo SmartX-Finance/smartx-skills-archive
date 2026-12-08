@@ -1,3 +1,5 @@
+> **Archived: not maintained, with known issues. Do not use with real funds.** The skills SmartX maintains are in [smartx-agentic-suite](https://github.com/SmartX-Finance/smartx-agentic-suite); this skill's issues are listed in the [archive README](../README.md#known-issues).
+
 # Day 4: [AIBTC Skills Comp Day 4] Hermetica Yield Rotator
 > **Original PR:** https://github.com/BitflowFinance/bff-skills/pull/56 (merged)
 > **Live upstream:** https://github.com/BitflowFinance/bff-skills/tree/main/skills/hermetica-yield-rotator

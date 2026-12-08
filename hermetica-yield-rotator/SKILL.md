@@ -11,6 +11,8 @@ metadata:
   tags: "defi, hermetica, usdh, staking, bitflow, yield, rotation, actions, mainnet-only, l2"
 ---
 
+> **Archived: not maintained, with known issues. Do not use with real funds.** The skills SmartX maintains are in [smartx-agentic-suite](https://github.com/SmartX-Finance/smartx-agentic-suite); this skill's issues are listed in the [archive README](../README.md#known-issues).
+
 # Hermetica Yield Rotator
 
 Cross-protocol yield rotator that monitors Hermetica USDh staking APY against Bitflow HODLMM dlmm_1 APR and executes capital rotation to the higher-yielding protocol on Stacks mainnet.

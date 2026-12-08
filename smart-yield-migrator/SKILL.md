@@ -11,6 +11,8 @@ metadata:
   tags: "defi, read-only, mainnet-only, infrastructure"
 ---
 
+> **Archived: not maintained, with known issues. Do not use with real funds.** The skills SmartX maintains are in [smartx-agentic-suite](https://github.com/SmartX-Finance/smartx-agentic-suite); this skill's issues are listed in the [archive README](../README.md#known-issues).
+
 # Smart Yield Migrator
 
 One command that runs a full "Migration Checklist" before recommending any capital move across Stacks DeFi protocols. Scans live APY, estimates the real gas cost, and applies a **Yield-to-Gas profit gate**, so agents and users in capital-constrained markets never pay more in fees than they earn in extra yield.

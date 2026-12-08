@@ -11,6 +11,8 @@ metadata:
   tags: "defi, read-only, mainnet-only, infrastructure"
 ---
 
+> **Archived: not maintained, with known issues. Do not use with real funds.** The skills SmartX maintains are in [smartx-agentic-suite](https://github.com/SmartX-Finance/smartx-agentic-suite); this skill's issues are listed in the [archive README](../README.md#known-issues).
+
 # hodlmm-tenure-protector
 
 > **⚠️ DEPRECATED**: This skill's core premise was flawed. Bitcoin L1 has no price awareness, so tenure staleness is not a valid safety signal for LP rebalancing. Identified by [@JakeBlockchain in PR #125 review](https://github.com/BitflowFinance/bff-skills/pull/125). PR closed. The useful parts (decision gate architecture) were absorbed into [day-8-hodlmm-rebalance-arbiter](../day-8-hodlmm-rebalance-arbiter/), which uses only defensible signals. Kept here as historical record.
