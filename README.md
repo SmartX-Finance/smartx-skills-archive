@@ -136,7 +136,9 @@ how it reached this state; the two older entries and this README, which began as
 beside the skills that stayed, is at
 [`c3be639`](https://github.com/SmartX-Finance/smartx-agentic-suite/tree/c3be639).
 `hodlmm-position-exit` carries one commit more, from the day of the split, which corrected its
-docs and a code comment to say its cooldown is its own and not shared with other skills. The
+docs and a code comment to say its cooldown is its own and not shared with other skills. That
+commit, `ed71686`, keeps the live library's message, which describes the whole commit there (the
+library keeping nine skills and six moving out); here it changes only the pool exit's four files. The
 on-chain records for the two merged skills, an inventory correction on 2026-04-18 and a Hermetica
 silo claim on 2026-04-29, and for the position exit's withdrawal on 2026-04-19, stay in that
 library's
@@ -146,8 +148,9 @@ library's
 
 One folder per skill at the top level, the layout the AIBTC registry uses, so the `entry` path in
 each `SKILL.md` resolves from here. Each folder holds `SKILL.md`, `AGENT.md`, `README.md` and the
-TypeScript source. Each `SKILL.md` and `README.md` opens with one line saying the skill is archived
-and not for real funds; everything under that line is as the skill left the live library.
+TypeScript source. Each `SKILL.md`, `AGENT.md` and `README.md` carries one line near its top, after
+any frontmatter, saying the skill is archived and not for real funds; apart from that line, each
+file is as the skill left the live library.
 
 `hermetica-yield-rotator/tests/` holds the only test file. With the packages installed as the live
 library's README describes, it passes (11 cases, checked 8 December 2026). Nothing else here has

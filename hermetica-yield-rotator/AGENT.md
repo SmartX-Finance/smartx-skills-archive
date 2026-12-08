@@ -4,6 +4,8 @@ skill: hermetica-yield-rotator
 description: "Cross-protocol yield rotator: monitors Hermetica USDh staking APY vs Bitflow HODLMM dlmm_1 APR and executes capital rotation to the higher-yielding protocol on Stacks mainnet. Write-capable: outputs MCP commands for stake, unstake, withdraw-claim, and rotate actions. Requires --confirm for all write operations."
 ---
 
+> **Archived: not maintained, with known issues. Do not use with real funds.** The skills SmartX maintains are in [smartx-agentic-suite](https://github.com/SmartX-Finance/smartx-agentic-suite); this skill's issues are listed in the [archive README](../README.md#known-issues).
+
 # Hermetica Yield Rotator: Agent Safety Rules
 
 ## Guardrails

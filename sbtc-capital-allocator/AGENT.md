@@ -4,6 +4,8 @@ skill: sbtc-capital-allocator
 description: "Autonomous sBTC capital allocator that routes between HODLMM and Zest based on risk-adjusted yield, with DCA execution mode triggered by market risk signals."
 ---
 
+> **Archived: not maintained, with known issues. Do not use with real funds.** The skills SmartX maintains are in [smartx-agentic-suite](https://github.com/SmartX-Finance/smartx-agentic-suite); this skill's issues are listed in the [archive README](../README.md#known-issues).
+
 # Agent Behavior: sBTC Capital Allocator
 
 ## Decision order

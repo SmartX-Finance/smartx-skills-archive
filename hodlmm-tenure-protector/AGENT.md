@@ -4,6 +4,8 @@ skill: hodlmm-tenure-protector
 description: "Agent behavioral rules for the Nakamoto tenure-aware HODLMM risk monitor: protects concentrated liquidity from stale-tenure toxic flow."
 ---
 
+> **Archived: not maintained, with known issues. Do not use with real funds.** The skills SmartX maintains are in [smartx-agentic-suite](https://github.com/SmartX-Finance/smartx-agentic-suite); this skill's issues are listed in the [archive README](../README.md#known-issues).
+
 # hodlmm-tenure-protector: Agent Behavior Rules
 
 ## Decision order

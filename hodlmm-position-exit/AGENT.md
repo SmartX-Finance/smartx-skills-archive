@@ -4,6 +4,8 @@ skill: hodlmm-position-exit
 description: "Pure-exit write skill for HODLMM concentrated liquidity. Interactive wallet-password prompt, TTY-required, triple-gated with 4h cooldown and mempool depth guard. Use when you need to stop earning from a HODLMM pool and get the capital back into the wallet as raw X/Y balances."
 ---
 
+> **Archived: not maintained, with known issues. Do not use with real funds.** The skills SmartX maintains are in [smartx-agentic-suite](https://github.com/SmartX-Finance/smartx-agentic-suite); this skill's issues are listed in the [archive README](../README.md#known-issues).
+
 # HODLMM Position Exit: Agent Decision Guide
 
 ## When to use this skill

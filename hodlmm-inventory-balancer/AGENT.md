@@ -4,6 +4,8 @@ skill: hodlmm-inventory-balancer
 description: "Autonomous HODLMM inventory balancer, restores a target token-exposure ratio by routing a corrective Bitflow swap and a hodlmm-move-liquidity redeploy, gated by the shared 4h per-pool cooldown."
 ---
 
+> **Archived: not maintained, with known issues. Do not use with real funds.** The skills SmartX maintains are in [smartx-agentic-suite](https://github.com/SmartX-Finance/smartx-agentic-suite); this skill's issues are listed in the [archive README](../README.md#known-issues).
+
 # Agent Behavior: HODLMM Inventory Balancer
 
 ## Decision order
